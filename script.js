@@ -3,8 +3,6 @@
 ═══════════════════════════════════════ */
 
 /* ── Mobile Blocker Check ── */
-
-// script.js 
 const isMobileDevice = /Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent) || window.innerWidth < 992;
 if (isMobileDevice) {
   document.body.classList.add('mobile-detected');
@@ -146,7 +144,7 @@ function drawTexturedBlock(ctx, size, blockType) {
       ['#a04030', '#a04030', '#602010', '#602010']
     ];
   }
-// for div 
+
   for (let r = 0; r < 4; r++) {
     for (let c = 0; c < 4; c++) {
       ctx.fillStyle = colors[r][c];
@@ -287,25 +285,36 @@ document.querySelectorAll('.tab-btn').forEach(btn => {
   });
 });
 
-/* ── Download button ── */
+/* ── Download button (LOCKED – toast popup) ── */
 const dlBtn = document.getElementById('dlBtn');
-const dlProgress = document.getElementById('dlProgress');
+const dlToast = document.getElementById('dlToast');
+let toastTimer = null;
 
-if (dlBtn) {
-  dlBtn.addEventListener('click', () => {
-    dlProgress.classList.add('active');
-    const bar  = dlProgress.querySelector('.dl-progress-bar');
-    const text = dlProgress.querySelector('.dl-progress-text');
-    bar.style.width = '0%';
-    text.textContent = 'Preparing download…';
+if (dlBtn && dlToast) {
+  dlBtn.addEventListener('click', (e) => {
+    e.preventDefault();
 
-    setTimeout(() => { bar.style.width = '40%'; text.textContent = 'Starting download…'; }, 200);
-    setTimeout(() => { bar.style.width = '75%'; text.textContent = 'Downloading VoxelWorld.zip…'; }, 800);
-    setTimeout(() => {
-      bar.style.width = '100%';
-      text.textContent = '✅ Download started!';
-    }, 1800);
-    setTimeout(() => dlProgress.classList.remove('active'), 4000);
+    // If already showing, reset it
+    if (toastTimer) {
+      clearTimeout(toastTimer);
+      dlToast.classList.remove('active', 'hiding');
+    }
+
+    // Show toast
+    requestAnimationFrame(() => {
+      dlToast.classList.add('active');
+      dlToast.classList.remove('hiding');
+    });
+
+    // Auto-hide after 3 seconds
+    toastTimer = setTimeout(() => {
+      dlToast.classList.add('hiding');
+      dlToast.classList.remove('active');
+      setTimeout(() => {
+        dlToast.classList.remove('hiding');
+        toastTimer = null;
+      }, 500);
+    }, 3000);
   });
 }
 
