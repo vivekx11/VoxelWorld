@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>"VoxelWorld" Build Your Own World | Coming Soon</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Rajdhani:wght@400;600;700&family=Orbitron:wght@400;700;900&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- ░░ CURSOR ░░ -->
+  <div class="cursor-dot"></div>
+  <div class="cursor-ring"></div>
+
+  <!-- ░░ LOADER ░░ -->
+  <div id="loader">
+    <div class="loader-inner">
+      <div class="loader-blocks">
+        <div class="lb lb1"></div>
+        <div class="lb lb2"></div>
+        <div class="lb lb3"></div>
+        <div class="lb lb4"></div>
+      </div>
+      <p class="loader-text">"Loading World"<span class="dots"></span></p>
+      <div class="loader-bar-wrap">
+        <div class="loader-bar"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ░░ MOBILE BLOCKER ░░ -->
+  <div id="mobile-blocker">
+    <div class="blocker-dialog">
+      <h2>⚠️ SORRY!</h2>
+      <p>This is a PC game. Please open this website on a desktop or laptop computer to download and play VoxelWorld.
+      </p>
+    </div>
+  </div>
+
+  <!-- ░░ NAV ░░ -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-logo">
+      <span class="logo-pixel">"Voxel</span><span class="logo-gold">World"</span>
+      <span class="nav-beta-tag">COMING SOON</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#home" class="nav-link">Home</a></li>
+      <li><a href="#beta" class="nav-link">What's Coming</a></li>
+      <li><a href="#controls" class="nav-link">Controls</a></li>
+      <li><a href="#download" class="nav-link">Download</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- ░░ HERO ░░ -->
+  <section class="hero" id="home">
+    <canvas id="heroCanvas"></canvas>
+    <div class="hero-particles" id="heroParticles"></div>
+
+    <div class="hero-content">
+      <div class="beta-notice-pill">
+        <span class="beta-dot"></span>
+        <span class="beta-pill-title">UNDER DEVELOPMENT</span>
+        <span class="beta-pill-text">— Launching In The Upcoming Months!</span>
+      </div>
+
+      <h1 class="hero-title">
+        <span class="ht-line1">VOXEL</span>
+        <span class="ht-line2">WORLD</span>
+      </h1>
+
+      <p class="hero-tagline">BUILD YOUR OWN WORLD</p>
+      <p class="hero-coming-soon"> Game is under active development &amp; releasing soon!</p>
+
+      <div class="hero-actions">
+        <a href="#beta" class="btn-primary">
+          <span class="btn-icon"></span>
+          <span class="btn-text">See What's Coming</span>
+        </a>
+        <a href="#download" class="btn-secondary">
+          <span class="btn-text">Notify Me</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="hero-scroll-hint">
+      <span>SCROLL DOWN</span>
+      <div class="scroll-arrow"></div>
+    </div>
+  </section>
+
+  <!-- ░░ MARQUEE ░░ -->
+  <div class="marquee-wrap">
+    <div class="marquee-track">
+      <span>🚀 COMING SOON</span>
+      <span>🎮 VOXELWORLD &rarr; BUILD YOUR OWN WORLD</span>
+      <span>🔨 UNDER ACTIVE DEVELOPMENT</span>
+      <span>🧱 PLACE BLOCKS</span>
+      <span>⛏ BREAK TERRAIN</span>
+      <span>🏃 PARKOUR LEVEL</span>
+      <span>🏰 STONE CASTLE</span>
+      <span>🌍 OPEN WORLD</span>
+      <span>⚡ 60 FPS</span>
+      <span>🎮 FREE TO PLAY</span>
+      <span>📦 ONE-CLICK EXE</span>
+      <span>🚀 RELEASING IN UPCOMING MONTHS</span>
+      <span>🎮 VOXELWORLD &rarr; BUILD YOUR OWN WORLD</span>
+      <span>✨ STAY TUNED FOR LAUNCH</span>
+      <span>🧱 PLACE BLOCKS</span>
+      <span>⛏ BREAK TERRAIN</span>
+    </div>
+  </div>
+
+
+  <!-- ░░ CONTROLS ░░ -->
+  <section id="controls" class="section controls-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">KEYBOARD</span>
+        <h2 class="section-title">Game <span class="gold">Controls</span></h2>
+      </div>
+      <div class="controls-layout">
+        <div class="keyboard-visual reveal">
+          <div class="key-row">
+            <div class="key wide key-tab">TAB</div>
+            <div class="key key-q">Q</div>
+            <div class="key key-w active-key">W</div>
+            <div class="key key-e">E</div>
+            <div class="key key-r">R</div>
+          </div>
+          <div class="key-row">
+            <div class="key wide key-caps">CAPS</div>
+            <div class="key key-a active-key">A</div>
+            <div class="key key-s active-key">S</div>
+            <div class="key key-d active-key">D</div>
+            <div class="key key-f">F</div>
+          </div>
+          <div class="key-row">
+            <div class="key wide key-shift">SHIFT</div>
+            <div class="key key-z">Z</div>
+            <div class="key key-x">X</div>
+            <div class="key key-c">C</div>
+          </div>
+          <div class="key-row">
+            <div class="key wide2 key-ctrl active-key">CTRL</div>
+            <div class="key wide3 key-space">SPACE</div>
+          </div>
+          <div class="mouse-visual">
+            <div class="mouse-body">
+              <div class="mouse-left active-key"></div>
+              <div class="mouse-divider"></div>
+              <div class="mouse-right active-key"></div>
+              <div class="mouse-scroll"></div>
+            </div>
+            <div class="mouse-labels">
+              <span>Place</span>
+              <span>Break</span>
+            </div>
+          </div>
+        </div>
+        <div class="controls-list reveal">
+          <div class="ctrl-item">
+            <div class="ctrl-keys"><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd></div>
+            <div class="ctrl-desc">
+              <strong>Move</strong>
+              <span>Walk around the world</span>
+            </div>
+          </div>
+          <div class="ctrl-item">
+            <div class="ctrl-keys"><kbd>Mouse</kbd></div>
+            <div class="ctrl-desc">
+              <strong>Look Around</strong>
+              <span>Rotate camera view</span>
+            </div>
+          </div>
+          <div class="ctrl-item">
+            <div class="ctrl-keys"><kbd>1</kbd><span>–</span><kbd>7</kbd></div>
+            <div class="ctrl-desc">
+              <strong>Select Block</strong>
+              <span>Switch active block type</span>
+            </div>
+          </div>
+          <div class="ctrl-item">
+            <div class="ctrl-keys"><kbd>LClick</kbd></div>
+            <div class="ctrl-desc">
+              <strong>Place Block</strong>
+              <span>Add block to world</span>
+            </div>
+          </div>
+          <div class="ctrl-item">
+            <div class="ctrl-keys"><kbd>RClick</kbd></div>
+            <div class="ctrl-desc">
+              <strong>Break Block</strong>
+              <span>Remove block from world</span>
+            </div>
+          </div>
+          <div class="ctrl-item">
+            <div class="ctrl-keys"><kbd>Ctrl</kbd><span>+</span><kbd>S</kbd></div>
+            <div class="ctrl-desc">
+              <strong>Enter Level 1</strong>
+              <span>Start the parkour challenge</span>
+            </div>
+          </div>
+          <div class="ctrl-item">
+            <div class="ctrl-keys"><kbd>ESC</kbd></div>
+            <div class="ctrl-desc">
+              <strong>Back / Quit</strong>
+              <span>Return to previous screen</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="grass-divider"></div>
+
+  <!-- ░░ WHAT'S COMING SECTION ░░ -->
+  <section id="beta" class="section beta-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">UNDER DEVELOPMENT</span>
+        <h2 class="section-title">What's <span class="gold">Coming</span></h2>
+        <p class="section-sub">VoxelWorld is under active development. Our team is building something amazing — here's a
+          sneak peek at what we're working on!</p>
+      </div>
+
+      <div class="beta-alert-box reveal">
+        <div class="alert-icon">🔨</div>
+        <div class="alert-content">
+          <h3>Game Release: Coming In Upcoming Months!</h3>
+          <p>We are actively building VoxelWorld from the ground up — a fast voxel engine, immersive world generation,
+            multiplayer support, and much more. Stay tuned for the official launch!</p>
+        </div>
+      </div>
+
+      <div class="roadmap-grid reveal">
+        <!-- Card 1: Core Features We're Building -->
+        <div class="roadmap-card current-beta">
+          <div class="card-badge badge-now">IN DEVELOPMENT</div>
+          <h3 class="card-title"> Core Features We're Building</h3>
+          <ul class="roadmap-list">
+            <li><span class="gear-icon">⚙</span> <strong>Fast Voxel Engine:</strong> Targeting smooth 60 FPS performance
+            </li>
+            <li><span class="gear-icon">⚙</span> <strong>Block Building &amp; Breaking:</strong> Full sandbox
+              terraforming</li>
+            <li><span class="gear-icon">⚙</span> <strong>Multiple Block Types:</strong> Grass, Dirt, Stone, Wood, Brick,
+              Glass &amp; more</li>
+            <li><span class="gear-icon">⚙</span> <strong>Parkour Challenge Level:</strong> Special action obstacle
+              course</li>
+            <li><span class="gear-icon">⚙</span> <strong>1-Click Portable Executable:</strong> Double-click and play
+              instantly</li>
+          </ul>
+        </div>
+
+        <!-- Card 2: Advanced Features Planned -->
+        <div class="roadmap-card future-features">
+          <div class="card-badge badge-future">PLANNED FOR LAUNCH</div>
+          <h3 class="card-title"> Advanced Features Planned</h3>
+          <ul class="roadmap-list">
+            <li><span class="star-icon">★</span> <strong>Multiplayer Co-Op:</strong> Join friends online and build
+              together</li>
+            <li><span class="star-icon">★</span> <strong>Survival &amp; Crafting Mode:</strong> Resources, crafting
+              recipes &amp; mobs</li>
+            <li><span class="star-icon">★</span> <strong>Custom Skins &amp; Textures:</strong> Personalize your
+              character &amp; block styles</li>
+            <li><span class="star-icon">★</span> <strong>Infinite Biomes &amp; Caves:</strong> Procedural world gen
+              &amp; subterranean exploration</li>
+            <li><span class="star-icon">★</span> <strong>Dynamic Weather &amp; Lighting:</strong> Realistic day/night
+              cycles &amp; shadows</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="grass-divider"></div>
+
+  <!-- ░░ DOWNLOAD ░░ -->
+  <section id="download" class="section download-section">
+    <div class="download-bg-anim" id="dlBgAnim"></div>
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">COMING SOON</span>
+        <h2 class="section-title">Download <span class="gold">Coming Soon</span></h2>
+        <p class="section-sub">We're working hard to bring VoxelWorld to you. The game will be free to download when it
+          launches!</p>
+      </div>
+
+      <div class="dl-card reveal">
+        <div class="dl-card-inner">
+          <div class="dl-left">
+            <div class="dl-icon-big">🔒</div>
+            <div class="dl-info">
+              <h3 class="dl-title">VoxelWorld.zip</h3>
+              <p class="dl-meta">Windows 10 / 11 &nbsp;·&nbsp; Free Forever</p>
+              <div class="dl-badges">
+                <span class="badge badge-purple"> Under Development</span>
+                <span class="badge badge-green">Standalone EXE</span>
+                <span class="badge badge-gold">Coming Soon</span>
+              </div>
+            </div>
+          </div>
+          <div class="dl-right">
+            <div class="dl-checklist">
+              <div class="dl-check"><span>★</span>
+                <p>Standalone EXE — no Python required</p>
+              </div>
+              <div class="dl-check"><span>★</span>
+                <p>Extract ZIP → double-click to run</p>
+              </div>
+              <div class="dl-check"><span>★</span>
+                <p>Open world + Parkour levels included</p>
+              </div>
+              <div class="dl-check"><span>★</span>
+                <p>Full block building &amp; breaking</p>
+              </div>
+            </div>
+            <button class="btn-primary dl-btn dl-locked" id="dlBtn" type="button">
+              <span class="btn-icon">🔒</span>
+              <span class="btn-text">Download Not Available Yet</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="install-steps reveal">
+        <div class="step">
+          <div class="step-num">01</div>
+          <div class="step-icon">⏳</div>
+          <h4>Wait For Launch</h4>
+          <p>We'll announce when VoxelWorld is ready</p>
+        </div>
+        <div class="step-connector"></div>
+        <div class="step">
+          <div class="step-num">02</div>
+          <div class="step-icon">⬇</div>
+          <h4>Download</h4>
+          <p>Grab the free ZIP file from this page</p>
+        </div>
+        <div class="step-connector"></div>
+        <div class="step">
+          <div class="step-num">03</div>
+          <div class="step-icon">📂</div>
+          <h4>Extract &amp; Play</h4>
+          <p>Right-click → Extract All → Run <code>VoxelWorld.exe</code></p>
+        </div>
+        <div class="step-connector"></div>
+        <div class="step">
+          <div class="step-num">04</div>
+          <div class="step-icon">🎮</div>
+          <h4>Enjoy!</h4>
+          <p>Game launches instantly — start building</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░ FOOTER ░░ -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-logo">
+        <span class="logo-pixel">Voxel</span><span class="logo-gold">World</span>
+      </div>
+      <p class="footer-tagline">"VoxelWorld" Build Your Own World</p>
+
+      <div class="footer-divider"></div>
+      <p class="footer-copy" style="margin-bottom: 12px;">
+        Developed by
+        <a href="https://vivekx11.in" target="_blank" rel="noopener noreferrer" class="footer-dev-link">vivekx11.in</a>
+        &nbsp;·&nbsp;
+        <a href="https://github.com/vivekx11" target="_blank" rel="noopener noreferrer" class="footer-dev-link">GitHub
+          (vivekx11)</a>
+      </p>
+      <p class="footer-copy">Made with ❤️ &amp; blocks &nbsp;·&nbsp; VoxelWorld © 2026 &nbsp;·&nbsp; Built with Python
+        &amp; Ursina Engine</p>
+    </div>
+    <!-- footer block deco -->
+    <div class="footer-blocks">
+      <div class="ftb ftb1"></div>
+      <div class="ftb ftb2"></div>
+      <div class="ftb ftb3"></div>
+      <div class="ftb ftb4"></div>
+      <div class="ftb ftb5"></div>
+      <div class="ftb ftb6"></div>
+      <div class="ftb ftb7"></div>
+    </div>
+  </footer>
+
+  <!-- ░░ TOAST POPUP ░░ -->
+  <div id="dlToast" class="toast-popup">
+    <div class="toast-icon">🔒</div>
+    <div class="toast-content">
+      <p class="toast-title">Download Not Available Yet!</p>
+      <p class="toast-msg">We're working on it — stay tuned for the launch!</p>
+    </div>
+    <div class="toast-progress"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
